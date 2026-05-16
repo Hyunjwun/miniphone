@@ -1,0 +1,100 @@
+<!-- music.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Music</title>
+ <link
+  rel="icon"
+  type="image/png"
+  href="music.png">
+<link rel="stylesheet"
+href="music.css">
+</head>
+<body>
+
+<div class="music-phone">
+
+    <div class="speaker"></div>
+
+    <div class="screen">
+
+        <div class="top-bar">
+
+            <span id="musicTime">
+                9:41
+            </span>
+
+            <h2>Music</h2>
+
+            <span>♫</span>
+
+        </div>
+
+        <!-- PLAYER -->
+
+        <div class="player">
+
+            <img
+            src="cover1.jpg"
+            class="cover"
+            id="cover">
+
+            <h3 id="title">
+                Song One
+            </h3>
+
+            <p id="artist">
+                Artist One
+            </p>
+
+            <input
+            type="range"
+            value="0"
+            id="progress">
+
+            <!-- CONTROLS -->
+
+            <div class="controls">
+
+                <button
+                onclick="prevSong()">
+                    ⏮
+                </button>
+
+                <button
+                onclick="togglePlay()"
+                id="playBtn">
+                    ▶
+                </button>
+
+                <button
+                onclick="nextSong()">
+                    ⏭
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<button class="back-home"
+onclick="goHome()">
+    Home
+</button>
+
+<div class="home-btn"></div>
+</div>
+
+<audio id="audio"></audio>
+
+<script src="music.js"></script>
+
+</body>
+</html>
